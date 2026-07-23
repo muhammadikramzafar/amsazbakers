@@ -1,4 +1,4 @@
-@extends('admin.layouts.app')
+﻿@extends('admin.layouts.app')
 @section('title', isset($recipe) ? 'Edit Recipe' : 'Add Recipe')
 @section('breadcrumb', isset($recipe) ? 'Edit Recipe' : 'Add Recipe')
 
@@ -179,7 +179,7 @@
             <label class="form-label">SEO Title</label>
             <input class="form-control" type="text" name="seo_title"
                    value="{{ old('seo_title', $recipe->seo_title ?? '') }}"
-                   placeholder="Best Chocolate Cake Recipe — Azmeer Bakery" />
+                   placeholder="Best Chocolate Cake Recipe — Amsaz Sweets" />
           </div>
           <div class="form-group">
             <label class="form-label">Meta Description</label>

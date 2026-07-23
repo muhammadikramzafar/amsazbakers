@@ -1,5 +1,5 @@
-@extends('frontend.layouts.app')
-@section('title', 'Contact Us — Azmeer Bakery')
+﻿@extends('frontend.layouts.app')
+@section('title', 'Contact Us — Amsaz Sweets')
 
 @section('content')
 
@@ -113,7 +113,7 @@
         </div>
         <div>
           <p class="cic__label">Email</p>
-          <a href="mailto:hello@azmeerbakery.pk" class="cic__value cic__value--link">hello@azmeerbakery.pk</a>
+          <a href="mailto:hello@Amsazbakery.pk" class="cic__value cic__value--link">hello@Amsazbakery.pk</a>
         </div>
       </div>
       <div class="contact-info-card">

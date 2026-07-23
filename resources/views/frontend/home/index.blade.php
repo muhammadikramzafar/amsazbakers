@@ -1,6 +1,6 @@
-@extends('frontend.layouts.app')
+﻿@extends('frontend.layouts.app')
 
-@section('title', $hp->seo_title ?: 'Azmeer Bakery — Crafted with Love, Delivered Fresh')
+@section('title', $hp->seo_title ?: 'Amsaz Sweets — Crafted with Love, Delivered Fresh')
 
 @if($hp->seo_description)
 @section('meta_description', $hp->seo_description)
@@ -590,8 +590,8 @@
        ══════════════════════════════════════════════ --}}
   <section class="instagram-section">
     <div class="instagram-section__header">
-      <h2 class="instagram-section__title">Follow our Story <span>@AzmeerBakery</span></h2>
-      <a href="https://www.instagram.com/azmeerbakery" target="_blank" rel="noopener" class="instagram-section__link">View on Instagram</a>
+      <h2 class="instagram-section__title">Follow our Story <span>@AmsazBakery</span></h2>
+      <a href="https://www.instagram.com/Amsazbakery" target="_blank" rel="noopener" class="instagram-section__link">View on Instagram</a>
     </div>
     <div class="instagram-grid">
       @if($hp->instagram_active && $instagramPosts->count())
@@ -606,8 +606,8 @@
       @else
         @php $instaImgs = ['insta-1','insta-2','insta-3','insta-4','insta-5','insta-6']; @endphp
         @foreach($instaImgs as $img)
-        <a class="instagram-post" href="https://www.instagram.com/azmeerbakery" target="_blank" rel="noopener" aria-label="View on Instagram">
-          <img src="{{ asset('storage/figma/'.$img.'.jpg') }}" alt="Azmeer Bakery on Instagram" loading="lazy">
+        <a class="instagram-post" href="https://www.instagram.com/Amsazbakery" target="_blank" rel="noopener" aria-label="View on Instagram">
+          <img src="{{ asset('storage/figma/'.$img.'.jpg') }}" alt="Amsaz Sweets on Instagram" loading="lazy">
           <div class="instagram-post__overlay">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
           </div>

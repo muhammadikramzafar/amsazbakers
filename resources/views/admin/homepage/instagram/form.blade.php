@@ -1,4 +1,4 @@
-@extends('admin.layouts.app')
+﻿@extends('admin.layouts.app')
 @section('title', isset($post) ? 'Edit Photo' : 'Add Photo')
 @section('breadcrumb', isset($post) ? 'Edit Photo' : 'Add Photo')
 
@@ -29,7 +29,7 @@
       <label class="form-label">Caption</label>
       <input class="form-control" type="text" name="caption"
              value="{{ old('caption', $post->caption ?? '') }}"
-             placeholder="Fresh croissants every morning 🥐 #azmeerbakery">
+             placeholder="Fresh croissants every morning 🥐 #Amsazbakery">
     </div>
     <div class="form-group">
       <label class="form-label">Instagram Post URL</label>

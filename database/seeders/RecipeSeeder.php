@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Database\Seeders;
 
@@ -27,8 +27,8 @@ class RecipeSeeder extends Seeder
 
         $recipes = [
             [
-                'title'             => 'Classic Azmeer Croissant',
-                'slug'              => 'classic-azmeer-croissant',
+                'title'             => 'Classic Amsaz Croissant',
+                'slug'              => 'classic-Amsaz-croissant',
                 'cat'               => 'breads-doughs',
                 'short_description' => 'Buttery, flaky, 27-layer laminated croissants just like the ones in our display case.',
                 'featured_image'    => 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80',

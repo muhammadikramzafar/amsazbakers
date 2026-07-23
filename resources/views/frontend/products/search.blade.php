@@ -1,6 +1,6 @@
-@extends('frontend.layouts.app')
+﻿@extends('frontend.layouts.app')
 
-@section('title', $q ? 'Search: '.e($q).' — Azmeer Bakery' : 'Search — Azmeer Bakery')
+@section('title', $q ? 'Search: '.e($q).' — Amsaz Sweets' : 'Search — Amsaz Sweets')
 
 @section('content')
 

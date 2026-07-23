@@ -1,4 +1,4 @@
-@extends('admin.layouts.app')
+﻿@extends('admin.layouts.app')
 @section('title', isset($user) ? 'Edit User' : 'Add User')
 @section('breadcrumb', isset($user) ? 'Edit User' : 'Add User')
 
@@ -29,7 +29,7 @@
       <input class="form-control @error('email') is-invalid @enderror"
              type="email" id="email" name="email"
              value="{{ old('email', $user->email ?? '') }}"
-             placeholder="user@azmeerbakery.pk" required />
+             placeholder="user@Amsazbakery.pk" required />
       @error('email')<p class="form-error">{{ $message }}</p>@enderror
     </div>
 

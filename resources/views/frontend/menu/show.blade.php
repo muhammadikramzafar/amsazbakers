@@ -1,6 +1,6 @@
-@extends('frontend.layouts.app')
+﻿@extends('frontend.layouts.app')
 
-@section('title', $menuItem->name.' — Azmeer Bakery Menu')
+@section('title', $menuItem->name.' — Amsaz Sweets Menu')
 @section('meta_description', Str::limit($menuItem->short_description ?: strip_tags($menuItem->description), 155))
 
 @push('styles')

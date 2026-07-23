@@ -1,5 +1,5 @@
-@extends('frontend.layouts.app')
-@section('title', 'Our Story — Azmeer Bakery')
+﻿@extends('frontend.layouts.app')
+@section('title', 'Our Story — Amsaz Sweets')
 
 @section('content')
 
@@ -19,14 +19,14 @@
       <span class="section-tag">Who We Are</span>
       <h2 class="about-intro__heading">Crafting Memories<br>Since 2008</h2>
       <span class="gold-rule" aria-hidden="true"></span>
-      <p>Founded in the heart of Lahore, Azmeer Bakery began as a humble kitchen experiment and grew into one of the city's most beloved bakeries. We blend traditional South Asian flavours with modern confectionery techniques to create truly unique experiences.</p>
+      <p>Founded in the heart of Lahore, Amsaz Sweets began as a humble kitchen experiment and grew into one of the city's most beloved bakeries. We blend traditional South Asian flavours with modern confectionery techniques to create truly unique experiences.</p>
       <p>Every product is handcrafted with the finest local ingredients — from farm-fresh dairy to hand-ground spices — ensuring that each bite carries the warmth of our heritage.</p>
       <a href="{{ route('products.listing') }}" class="btn btn--primary" style="margin-top: 24px; display: inline-flex;">Explore Our Menu</a>
     </div>
     <div class="about-intro__image">
       <img src="{{ asset('assets/frontend/img/about-bakery.jpg') }}"
            onerror="this.src='https://placehold.co/600x460/f3e2c7/5a3e2b?text=Our+Bakery'"
-           alt="Azmeer Bakery kitchen" loading="lazy" />
+           alt="Amsaz Sweets kitchen" loading="lazy" />
     </div>
   </div>
 </section>
@@ -109,7 +109,7 @@
         <div class="timeline-item__dot" aria-hidden="true"></div>
         <div class="timeline-item__content">
           <h4>The Beginning</h4>
-          <p>Azmeer's mother starts baking traditional mithai and cakes from her Gulberg home kitchen for neighbours and family events.</p>
+          <p>Amsaz's mother starts baking traditional mithai and cakes from her Gulberg home kitchen for neighbours and family events.</p>
         </div>
       </div>
       <div class="timeline-item">
@@ -117,7 +117,7 @@
         <div class="timeline-item__dot" aria-hidden="true"></div>
         <div class="timeline-item__content">
           <h4>First Shop Opens</h4>
-          <p>The first Azmeer Bakery outlet opens on Main Boulevard, Gulberg — famous for cardamom croissants and layered cakes.</p>
+          <p>The first Amsaz Sweets outlet opens on Main Boulevard, Gulberg — famous for cardamom croissants and layered cakes.</p>
         </div>
       </div>
       <div class="timeline-item">

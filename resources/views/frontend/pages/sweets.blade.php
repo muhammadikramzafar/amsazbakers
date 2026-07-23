@@ -1,6 +1,6 @@
-@extends('frontend.layouts.app')
+﻿@extends('frontend.layouts.app')
 @section('title', 'Sweets — ' . config('app.name'))
-@section('meta_description', 'Traditional Pakistani mithai and modern desserts handcrafted at Azmeer Bakery.')
+@section('meta_description', 'Traditional Pakistani mithai and modern desserts handcrafted at Amsaz Sweets.')
 
 @section('content')
 <section class="page-hero">

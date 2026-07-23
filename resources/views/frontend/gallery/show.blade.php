@@ -1,7 +1,7 @@
-@extends('frontend.layouts.app')
+﻿@extends('frontend.layouts.app')
 
-@section('title', $galleryAlbum->name.' — Gallery — Azmeer Bakery')
-@section('meta_description', Str::limit($galleryAlbum->description ?: 'View '.$galleryAlbum->name.' gallery at Azmeer Bakery.', 155))
+@section('title', $galleryAlbum->name.' — Gallery — Amsaz Sweets')
+@section('meta_description', Str::limit($galleryAlbum->description ?: 'View '.$galleryAlbum->name.' gallery at Amsaz Sweets.', 155))
 
 @push('styles')
 <style>

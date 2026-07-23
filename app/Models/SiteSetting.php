@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace App\Models;
 
@@ -24,9 +24,9 @@ class SiteSetting extends Model
         return static::firstOrCreate(
             ['id' => 1],
             [
-                'website_name'   => config('app.name', 'Azmeer Bakery'),
+                'website_name'   => config('app.name', 'Amsaz Sweets'),
                 'country'        => 'Pakistan',
-                'copyright_text' => '© ' . date('Y') . ' Azmeer Bakery. All rights reserved.',
+                'copyright_text' => '© ' . date('Y') . ' Amsaz Sweets. All rights reserved.',
             ]
         );
     }

@@ -1,4 +1,4 @@
-@extends('admin.layouts.app')
+﻿@extends('admin.layouts.app')
 @section('title', isset($page) ? 'Edit Page' : 'New Page')
 @section('breadcrumb', isset($page) ? 'Edit Page' : 'New Page')
 
@@ -70,7 +70,7 @@
           <input class="form-control @error('seo_title') is-invalid @enderror"
                  type="text" id="seo_title" name="seo_title"
                  value="{{ old('seo_title', $page->seo_title ?? '') }}"
-                 placeholder="About Us — Azmeer Bakery" />
+                 placeholder="About Us — Amsaz Sweets" />
           @error('seo_title')<p class="form-error">{{ $message }}</p>@enderror
         </div>
 

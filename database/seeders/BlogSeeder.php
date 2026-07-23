@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 
 namespace Database\Seeders;
 
@@ -41,7 +41,7 @@ class BlogSeeder extends Seeder
                 'slug'     => 'secret-behind-flaky-croissants',
                 'cat'      => 'baking-tips',
                 'excerpt'  => 'Getting a croissant right takes more than a good recipe — it takes patience, cold butter, and a technique passed down through generations.',
-                'content'  => '<p>At Azmeer Bakery, our croissants are laminated through 27 layers of pure butter dough. The key is keeping everything cold and working quickly. We rest the dough for 30 minutes between each fold to maintain those beautiful, airy layers.</p><p>The butter must be the same consistency as the dough — too hard and it breaks the layers, too soft and it melts in. We use premium European-style butter with 82% fat content for the richest flavour.</p><h2>Our Process</h2><p>We start at 4 AM every morning, shaping each croissant by hand before the first proof. Two hours later, they go into the oven at 190°C for exactly 18 minutes until deep golden brown.</p>',
+                'content'  => '<p>At Amsaz Sweets, our croissants are laminated through 27 layers of pure butter dough. The key is keeping everything cold and working quickly. We rest the dough for 30 minutes between each fold to maintain those beautiful, airy layers.</p><p>The butter must be the same consistency as the dough — too hard and it breaks the layers, too soft and it melts in. We use premium European-style butter with 82% fat content for the richest flavour.</p><h2>Our Process</h2><p>We start at 4 AM every morning, shaping each croissant by hand before the first proof. Two hours later, they go into the oven at 190°C for exactly 18 minutes until deep golden brown.</p>',
                 'image'    => 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80',
                 'featured' => true,
                 'tags'     => ['Baking', 'Pastry'],
@@ -51,7 +51,7 @@ class BlogSeeder extends Seeder
                 'slug'     => 'pakistani-mithai-deserves-place-on-table',
                 'cat'      => 'sweet-stories',
                 'excerpt'  => 'From barfi to gulab jamun, traditional Pakistani sweets carry centuries of culture and love in every bite.',
-                'content'  => '<p>Mithai is more than dessert in Pakistani culture — it is the language of celebration. Weddings, Eid, a new baby, a promotion — all marked with the exchange of beautifully boxed sweets.</p><p>At Azmeer Bakery, we blend traditional recipes from Lahore\'s old city bazaars with modern presentation. Our kaju katli uses only Kashmiri cashews, ground fine with pure desi ghee and hand-rolled to exactly 2mm thickness.</p>',
+                'content'  => '<p>Mithai is more than dessert in Pakistani culture — it is the language of celebration. Weddings, Eid, a new baby, a promotion — all marked with the exchange of beautifully boxed sweets.</p><p>At Amsaz Sweets, we blend traditional recipes from Lahore\'s old city bazaars with modern presentation. Our kaju katli uses only Kashmiri cashews, ground fine with pure desi ghee and hand-rolled to exactly 2mm thickness.</p>',
                 'image'    => 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&q=80',
                 'featured' => true,
                 'tags'     => ['Pakistani Sweets', 'Fusion'],
@@ -71,7 +71,7 @@ class BlogSeeder extends Seeder
                 'slug'     => 'day-in-life-of-head-baker',
                 'cat'      => 'behind-the-scenes',
                 'excerpt'  => 'Usman Khan starts his day at 3:30 AM. By the time Lahore wakes up, hundreds of fresh pastries are already out of the oven.',
-                'content'  => '<p>Usman has been baking professionally for 14 years, the last six of them at Azmeer Bakery. His day starts before dawn, mixing the first batch of doughs that need a long, cold fermentation.</p><p>By 6 AM, the bakery smells of butter and cardamom. The first trays of fresh bread come out. By 8 AM, the shop opens and the first customers are already waiting at the door.</p><p>"The best part," Usman says, "is when a customer tastes something and their eyes light up. That reaction — that\'s why I do this."</p>',
+                'content'  => '<p>Usman has been baking professionally for 14 years, the last six of them at Amsaz Sweets. His day starts before dawn, mixing the first batch of doughs that need a long, cold fermentation.</p><p>By 6 AM, the bakery smells of butter and cardamom. The first trays of fresh bread come out. By 8 AM, the shop opens and the first customers are already waiting at the door.</p><p>"The best part," Usman says, "is when a customer tastes something and their eyes light up. That reaction — that\'s why I do this."</p>',
                 'image'    => 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80',
                 'featured' => true,
                 'tags'     => ['Baking', 'Lahore'],
@@ -120,7 +120,7 @@ class BlogSeeder extends Seeder
                 'title'    => 'Gulab Jamun Cheesecake: Our Most Talked-About Fusion Dessert',
                 'slug'     => 'gulab-jamun-cheesecake-fusion-dessert',
                 'cat'      => 'our-recipes',
-                'excerpt'  => 'It started as an experiment. Now it is the dessert every customer asks about first when they visit Azmeer Bakery.',
+                'excerpt'  => 'It started as an experiment. Now it is the dessert every customer asks about first when they visit Amsaz Sweets.',
                 'content'  => '<p>The idea was simple: take the beloved gulab jamun — soft, syrup-soaked milk dumplings — and place them inside a creamy New York-style cheesecake. The result was electric.</p><p>The base is crushed digestive biscuits with desi ghee. The filling is a classic cream cheese batter, baked low and slow. While still warm, we press three full gulab jamuns into the top and let the syrup seep into the filling as it cools overnight.</p>',
                 'image'    => 'https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=800&q=80',
                 'featured' => true,

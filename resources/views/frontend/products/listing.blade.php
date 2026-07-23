@@ -1,6 +1,6 @@
-@extends('frontend.layouts.app')
+﻿@extends('frontend.layouts.app')
 
-@section('title', isset($category) ? $category->name.' — Azmeer Bakery' : 'Shop All — Azmeer Bakery')
+@section('title', isset($category) ? $category->name.' — Amsaz Sweets' : 'Shop All — Amsaz Sweets')
 
 @section('content')
 

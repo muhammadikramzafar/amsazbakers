@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <head>
   <meta charset="UTF-8" />
@@ -146,7 +146,7 @@
   <div class="auth-card">
 
     <div class="auth-card__header">
-      <a href="{{ route('home') }}" class="auth-card__logo">AZMEER BAKERY</a>
+      <a href="{{ route('home') }}" class="auth-card__logo">Amsaz Sweets</a>
       <p class="auth-card__subtitle">Admin Panel</p>
     </div>
 
@@ -155,7 +155,7 @@
     </div>
 
     <div class="auth-card__footer">
-      &copy; {{ date('Y') }} Azmeer Bakery. All rights reserved.
+      &copy; {{ date('Y') }} Amsaz Sweets. All rights reserved.
     </div>
 
   </div>
