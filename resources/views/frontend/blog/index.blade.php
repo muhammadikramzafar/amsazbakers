@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', 'Blog — Amsaz Sweets')
 @section('meta_description', 'Recipes, baking tips, and stories from the Amsaz Sweets kitchen.')

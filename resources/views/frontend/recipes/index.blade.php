@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', isset($activeCategory) ? $activeCategory->name . ' Recipes — Amsaz Sweets' : 'Recipes — Amsaz Sweets')
 @section('meta_description', isset($activeCategory) ? 'Browse ' . $activeCategory->name . ' recipes from Amsaz Sweets — step-by-step guides from our kitchen.' : 'Discover delicious recipes from Amsaz Sweets — from classic Pakistani sweets to artisan breads, cakes and seasonal specials.')

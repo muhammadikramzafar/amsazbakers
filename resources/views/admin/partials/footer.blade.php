@@ -1,4 +1,4 @@
-﻿{{-- ================================================================
+{{-- ================================================================
      ADMIN FOOTER  —  copyright bar at the bottom of main content
      Scripts are loaded in admin/layouts/app.blade.php after @yield('content')
      ================================================================ --}}

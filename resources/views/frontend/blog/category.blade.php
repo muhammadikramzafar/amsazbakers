@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', $blogCategory->name.' — Amsaz Sweets Blog')
 @section('meta_description', Str::limit($blogCategory->description ?: 'Browse articles in '.$blogCategory->name, 155))

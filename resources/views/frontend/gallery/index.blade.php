@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', 'Gallery — Amsaz Sweets')
 @section('meta_description', 'Browse our photo gallery — cakes, pastries, sweets and our beautiful bakery.')

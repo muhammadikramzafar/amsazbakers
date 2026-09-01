@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', ($blogPost->seo_title ?: $blogPost->title).' — Amsaz Sweets Blog')
 @section('meta_description', Str::limit($blogPost->seo_description ?: $blogPost->excerpt ?: strip_tags($blogPost->content), 155))

@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', $product->name.' — Amsaz Sweets')
 @section('meta_description', Str::limit($product->short_description ?: $product->description, 155))

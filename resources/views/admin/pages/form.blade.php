@@ -1,4 +1,4 @@
-﻿@extends('admin.layouts.app')
+@extends('admin.layouts.app')
 @section('title', isset($page) ? 'Edit Page' : 'New Page')
 @section('breadcrumb', isset($page) ? 'Edit Page' : 'New Page')
 

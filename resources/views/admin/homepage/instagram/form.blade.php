@@ -1,4 +1,4 @@
-﻿@extends('admin.layouts.app')
+@extends('admin.layouts.app')
 @section('title', isset($post) ? 'Edit Photo' : 'Add Photo')
 @section('breadcrumb', isset($post) ? 'Edit Photo' : 'Add Photo')
 

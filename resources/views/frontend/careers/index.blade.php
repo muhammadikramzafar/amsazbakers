@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', 'Careers — Amsaz Sweets')
 @section('meta_description', 'Join the Amsaz Sweets team. Browse open positions and apply online.')

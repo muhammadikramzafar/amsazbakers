@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', $jobListing->title.' — Careers — Amsaz Sweets')
 @section('meta_description', Str::limit(strip_tags($jobListing->description), 155))

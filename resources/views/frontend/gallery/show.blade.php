@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', $galleryAlbum->name.' — Gallery — Amsaz Sweets')
 @section('meta_description', Str::limit($galleryAlbum->description ?: 'View '.$galleryAlbum->name.' gallery at Amsaz Sweets.', 155))

@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', 'Our Menu — Amsaz Sweets')
 @section('meta_description', 'Explore Amsaz Sweets\'s full menu — breakfast, lunch, dinner, bakery items, sweets, beverages and seasonal specials. Order online or dine in.')

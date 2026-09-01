@@ -1,4 +1,4 @@
-﻿@extends('frontend.layouts.app')
+@extends('frontend.layouts.app')
 
 @section('title', ($recipe->seo_title ?: $recipe->title).' — Amsaz Sweets Recipes')
 @section('meta_description', Str::limit($recipe->seo_description ?: $recipe->short_description ?: strip_tags($recipe->description), 155))
