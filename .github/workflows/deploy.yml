@@ -152,5 +152,5 @@ jobs:
         run: |
           code=$(curl -s -o /dev/null -w '%{http_code}' "$SITE_URL/")
           echo "/ -> $code"
-          # Warning only until the site's database credentials in the shared .env are fixed.
-          [ "$code" = "200" ] || echo "::warning::Home page returned $code - check ~/amsazsweets_shared/.env (DB credentials) and storage/logs/laravel.log"
+          [ "$code" = "200" ] || { echo "::error::Home page returned $code - see storage/logs/laravel.log"; exit 1; }
+          up=$(curl -s -o /dev/null -w '%{http_code}' "$SITE_URL/up"); echo "/up -> $up"
