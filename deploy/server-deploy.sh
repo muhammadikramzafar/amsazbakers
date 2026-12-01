@@ -79,6 +79,9 @@ chmod 000 "$DEPLOYPATH"/.env.pre-deploy.* 2>/dev/null || true
 # 6. Laravel housekeeping (non-fatal: the app may be waiting on DB credentials)
 cd "$DEPLOYPATH"
 warn() { echo "WARNING: '$*' failed (check $SHARED/.env / database)"; }
+# Drop bootstrap caches synced from older releases (they can list dev-only providers)
+rm -f bootstrap/cache/packages.php bootstrap/cache/services.php bootstrap/cache/config.php bootstrap/cache/routes-*.php bootstrap/cache/events.php
+"$PHP" artisan package:discover || warn package:discover
 if ! grep -qE '^APP_KEY=.+' .env; then "$PHP" artisan key:generate --force || warn key:generate; fi
 "$PHP" artisan optimize:clear || warn optimize:clear
 if [ -f "$SHARED/AUTO_MIGRATE" ]; then "$PHP" artisan migrate --force || warn migrate; fi
