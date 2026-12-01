@@ -1,0 +1,6 @@
+---
+# Run by cPanel Git Version Control on the `production` branch (built by
+# .github/workflows/deploy.yml). All logic lives in deploy/server-deploy.sh.
+deployment:
+  tasks:
+    - /bin/bash deploy/server-deploy.sh

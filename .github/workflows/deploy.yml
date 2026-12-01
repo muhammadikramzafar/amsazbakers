@@ -1,0 +1,156 @@
+name: Deploy to production
+
+# Every push to master builds the Laravel app (composer --no-dev + Vite) on GitHub,
+# commits the built result to the `production` branch, then tells cPanel
+# (Git Version Control) to pull that branch and run .cpanel.yml, which syncs it
+# into the amsazsweets.pk docroot (see deploy/server-deploy.sh).
+#
+# Needs one repository secret: CPANEL_API_TOKEN (cPanel > Manage API Tokens).
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  CPANEL_HOST: sh00146.hostgator.com
+  CPANEL_USER: hxexlrte
+  REPO_ROOT: /home2/hxexlrte/repositories/amsazsweets.pk
+  DEPLOY_BRANCH: production
+  SITE_URL: https://amsazsweets.pk
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          extensions: intl, zip, mbstring, pdo_mysql, gd, bcmath, exif
+          tools: composer:v2
+          coverage: none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Composer install (production)
+        run: |
+          mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache
+          composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction --no-progress --no-scripts
+          composer dump-autoload --optimize --no-dev --no-scripts
+          rm -f bootstrap/cache/config.php bootstrap/cache/routes-*.php bootstrap/cache/packages.php bootstrap/cache/services.php
+
+      - name: Build front-end assets
+        run: |
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+          npm run build
+
+      - name: Assemble flattened release
+        run: |
+          set -euo pipefail
+          # Shared-hosting layout: public/ is mirrored to the repo root (index.php at root).
+          rsync -a --exclude='index.php' --exclude='.htaccess' --exclude='storage' public/ ./
+          cp deploy/root-index.php index.php
+          cp deploy/root.htaccess .htaccess
+          rsync -a --delete \
+            --exclude='/.git' --exclude='/.github' --exclude='/node_modules' \
+            --exclude='/tests' --exclude='/.claude' --exclude='/CLAUDE.md' \
+            --exclude='/.env' --exclude='/.env.*' --exclude='/.scratch' --exclude='/storage' \
+            --exclude='/phpunit.xml' --exclude='/*.zip' --exclude='/*.docx' --exclude='/~$*' \
+            ./ "$RUNNER_TEMP/release/"
+          echo "$GITHUB_SHA" > "$RUNNER_TEMP/release/REVISION"
+
+      - name: Commit release to the production branch
+        run: |
+          set -euo pipefail
+          git config user.name "deploy-bot"
+          git config user.email "deploy-bot"
+          if git ls-remote --exit-code --heads origin "$DEPLOY_BRANCH" >/dev/null; then
+            git fetch --depth=1 origin "+refs/heads/$DEPLOY_BRANCH:refs/remotes/origin/$DEPLOY_BRANCH"
+            git worktree add -B "$DEPLOY_BRANCH" "$RUNNER_TEMP/deploy" "origin/$DEPLOY_BRANCH"
+          else
+            git worktree add --orphan -b "$DEPLOY_BRANCH" "$RUNNER_TEMP/deploy"
+          fi
+          rsync -a --delete --exclude='.git' "$RUNNER_TEMP/release/" "$RUNNER_TEMP/deploy/"
+          cd "$RUNNER_TEMP/deploy"
+          # Ship everything (vendor/, build/), ignoring the app's own .gitignore.
+          printf '' > .gitignore
+          git add -A --force
+          if git diff --cached --quiet; then
+            echo "No changes in the built release."
+          else
+            git commit -q -m "Deploy ${GITHUB_SHA::7}: $(git -C "$GITHUB_WORKSPACE" log -1 --pretty=%s)"
+          fi
+          git push origin "$DEPLOY_BRANCH"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: production
+      url: https://amsazsweets.pk
+    env:
+      CPANEL_API_TOKEN: ${{ secrets.CPANEL_API_TOKEN }}
+    steps:
+      - name: Check secret
+        run: |
+          if [ -z "$CPANEL_API_TOKEN" ]; then
+            echo "::error::Add the CPANEL_API_TOKEN repository secret first."
+            exit 1
+          fi
+
+      - name: Pull production branch into cPanel
+        run: |
+          set -euo pipefail
+          r=$(curl -fsS -G "https://$CPANEL_HOST:2083/execute/VersionControl/update" \
+            -H "Authorization: cpanel $CPANEL_USER:$CPANEL_API_TOKEN" \
+            --data-urlencode "repository_root=$REPO_ROOT" \
+            --data-urlencode "branch=$DEPLOY_BRANCH")
+          if [ "$(echo "$r" | jq -r '.status')" != "1" ]; then
+            echo "::error::Pull failed: $(echo "$r" | jq -c '.errors')"
+            exit 1
+          fi
+          echo "Server is now at $(echo "$r" | jq -r '.data.last_update.identifier')"
+
+      - name: Run .cpanel.yml deployment
+        run: |
+          set -euo pipefail
+          api() { curl -fsS -G "https://$CPANEL_HOST:2083/execute/$1" \
+            -H "Authorization: cpanel $CPANEL_USER:$CPANEL_API_TOKEN" "${@:2}"; }
+          d=$(api VersionControlDeployment/create --data-urlencode "repository_root=$REPO_ROOT")
+          if [ "$(echo "$d" | jq -r '.status')" != "1" ]; then
+            echo "::error::Deploy failed to start: $(echo "$d" | jq -c '.errors')"
+            exit 1
+          fi
+          id=$(echo "$d" | jq -r '.data.deploy_id')
+          echo "Deployment $id queued"
+          for i in $(seq 1 60); do
+            sleep 5
+            row=$(api VersionControlDeployment/retrieve | jq -c --arg id "$id" '.data[] | select((.deploy_id|tostring)==$id)')
+            state=$(echo "$row" | jq -r '.timestamps | if .succeeded then "succeeded" elif .failed then "failed" elif .canceled then "canceled" else "running" end')
+            echo "[$i] $state"
+            [ "$state" = "succeeded" ] && exit 0
+            if [ "$state" = "failed" ] || [ "$state" = "canceled" ]; then
+              echo "::error::cPanel deployment $state. Log: $(echo "$row" | jq -r '.log_path')"; exit 1
+            fi
+          done
+          echo "::error::Timed out waiting for cPanel deployment $id"; exit 1
+
+      - name: Smoke test
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' "$SITE_URL/")
+          echo "/ -> $code"
+          # Warning only until the site's database credentials in the shared .env are fixed.
+          [ "$code" = "200" ] || echo "::warning::Home page returned $code - check ~/amsazsweets_shared/.env (DB credentials) and storage/logs/laravel.log"
