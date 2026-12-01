@@ -1,0 +1,2 @@
+name,slug,category_slug,subcategory_slug,sku,short_description,full_description,ingredients,nutritional_info,allergens,price,sale_price,image_filename,gallery_filenames,is_featured,is_bestseller,is_seasonal,is_active,is_available,badge,sort_order
+Kaju Katli,kaju-katli,sweets,barfi,SW-001,Diamond-cut cashew fudge,Made with premium Kashmiri cashews and pure desi ghee,Cashews; Sugar; Ghee; Silver leaf,Approx 120 kcal per piece,Nuts; Milk,850,750,kaju-katli.jpg,kaju-katli-2.jpg|kaju-katli-3.jpg,1,1,0,1,1,Bestseller,1
