@@ -1,7 +1,7 @@
 @extends('frontend.layouts.app')
 
-@section('title', 'Careers — Azmeer Bakery')
-@section('meta_description', 'Join the Azmeer Bakery team. Browse open positions and apply online.')
+@section('title', 'Careers — Amsaz Sweets')
+@section('meta_description', 'Join the Amsaz Sweets team. Browse open positions and apply online.')
 
 @push('styles')
 <style>
@@ -31,7 +31,7 @@
     <h1 class="page-banner__title">Careers</h1>
     <span class="gold-rule gold-rule--center"></span>
     <p style="margin-top:12px;color:#888;max-width:480px;margin-left:auto;margin-right:auto;">
-      Join the Azmeer Bakery family. We're always looking for passionate people to help us bring joy through food.
+      Join the Amsaz Sweets family. We're always looking for passionate people to help us bring joy through food.
     </p>
   </section>
 

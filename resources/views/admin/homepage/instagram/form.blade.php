@@ -29,7 +29,7 @@
       <label class="form-label">Caption</label>
       <input class="form-control" type="text" name="caption"
              value="{{ old('caption', $post->caption ?? '') }}"
-             placeholder="Fresh croissants every morning 🥐 #azmeerbakery">
+             placeholder="Fresh croissants every morning 🥐 #Amsazbakery">
     </div>
     <div class="form-group">
       <label class="form-label">Instagram Post URL</label>

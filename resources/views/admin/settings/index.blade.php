@@ -233,7 +233,7 @@
         <input class="form-control @error('copyright_text') is-invalid @enderror"
                type="text" id="copyright_text" name="copyright_text"
                value="{{ old('copyright_text', $settings->copyright_text) }}"
-               placeholder="© 2025 Azmeer Bakery. All rights reserved." />
+               placeholder="© 2025 Amsaz Sweets. All rights reserved." />
         @error('copyright_text')<p class="form-error">{{ $message }}</p>@enderror
       </div>
 

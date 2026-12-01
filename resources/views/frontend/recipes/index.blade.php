@@ -1,7 +1,7 @@
 @extends('frontend.layouts.app')
 
-@section('title', isset($activeCategory) ? $activeCategory->name . ' Recipes — Azmeer Bakery' : 'Recipes — Azmeer Bakery')
-@section('meta_description', isset($activeCategory) ? 'Browse ' . $activeCategory->name . ' recipes from Azmeer Bakery — step-by-step guides from our kitchen.' : 'Discover delicious recipes from Azmeer Bakery — from classic Pakistani sweets to artisan breads, cakes and seasonal specials.')
+@section('title', isset($activeCategory) ? $activeCategory->name . ' Recipes — Amsaz Sweets' : 'Recipes — Amsaz Sweets')
+@section('meta_description', isset($activeCategory) ? 'Browse ' . $activeCategory->name . ' recipes from Amsaz Sweets — step-by-step guides from our kitchen.' : 'Discover delicious recipes from Amsaz Sweets — from classic Pakistani sweets to artisan breads, cakes and seasonal specials.')
 
 @section('content')
 
@@ -10,7 +10,7 @@
   <div class="pg-hero__inner">
     <p class="pg-hero__eyebrow">Step-by-step from our kitchen</p>
     <h1 class="pg-hero__title">Recipes</h1>
-    <p class="pg-hero__sub">Bake, cook and create — every recipe perfected in the Azmeer kitchen and shared with love.</p>
+    <p class="pg-hero__sub">Bake, cook and create — every recipe perfected in the Amsaz kitchen and shared with love.</p>
   </div>
 </section>
 

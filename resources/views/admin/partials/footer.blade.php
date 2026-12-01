@@ -4,7 +4,7 @@
      ================================================================ --}}
 <footer class="admin-footer" role="contentinfo">
   <p class="admin-footer__copy">
-    &copy; {{ date('Y') }} <strong>Azmeer Bakery</strong>. All rights reserved.
+    &copy; {{ date('Y') }} <strong>Amsaz Sweets</strong>. All rights reserved.
   </p>
   <p class="admin-footer__version">
     Laravel {{ app()->version() }}

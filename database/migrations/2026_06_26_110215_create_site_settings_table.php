@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
 
             // General
-            $table->string('website_name')->default('Azmeer Bakery');
+            $table->string('website_name')->default('Amsaz Sweets');
             $table->string('tagline')->nullable();
             $table->string('logo')->nullable();
             $table->string('footer_logo')->nullable();

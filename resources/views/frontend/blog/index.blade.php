@@ -1,7 +1,7 @@
 @extends('frontend.layouts.app')
 
-@section('title', 'Blog — Azmeer Bakery')
-@section('meta_description', 'Recipes, baking tips, and stories from the Azmeer Bakery kitchen.')
+@section('title', 'Blog — Amsaz Sweets')
+@section('meta_description', 'Recipes, baking tips, and stories from the Amsaz Sweets kitchen.')
 
 @section('content')
 
@@ -9,7 +9,7 @@
 <section class="pg-hero pg-hero--blog">
   <div class="pg-hero__inner">
     <p class="pg-hero__eyebrow">From our kitchen to your screen</p>
-    <h1 class="pg-hero__title">The Azmeer Blog</h1>
+    <h1 class="pg-hero__title">The Amsaz Blog</h1>
     <p class="pg-hero__sub">Baking tips, behind-the-scenes stories, and everything we're loving right now.</p>
   </div>
 </section>

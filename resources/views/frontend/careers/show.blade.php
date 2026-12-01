@@ -1,6 +1,6 @@
 @extends('frontend.layouts.app')
 
-@section('title', $jobListing->title.' — Careers — Azmeer Bakery')
+@section('title', $jobListing->title.' — Careers — Amsaz Sweets')
 @section('meta_description', Str::limit(strip_tags($jobListing->description), 155))
 
 @push('styles')
@@ -106,7 +106,7 @@
           </div>
           <div class="form-group">
             <label class="form-label">Cover Letter</label>
-            <textarea name="cover_letter" class="form-control" rows="4" placeholder="Tell us about yourself and why you want to join Azmeer Bakery…">{{ old('cover_letter') }}</textarea>
+            <textarea name="cover_letter" class="form-control" rows="4" placeholder="Tell us about yourself and why you want to join Amsaz Sweets…">{{ old('cover_letter') }}</textarea>
           </div>
           <div class="form-group">
             <label class="form-label">Resume / CV * <span style="color:#aaa;font-weight:400;">(PDF, DOC, DOCX — max 5MB)</span></label>

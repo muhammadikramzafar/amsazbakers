@@ -6,7 +6,7 @@
 
     {{-- Col 1: Brand + social links --}}
     <div class="footer-col">
-      <p class="site-footer__brand-name">AZMEER BAKERY</p>
+      <p class="site-footer__brand-name">Amsaz Sweets</p>
       <p class="site-footer__tagline">
         Crafting the finest South Asian fusion delights. Every bite is a story of
         heritage and love, delivered fresh to your doorstep.
@@ -93,7 +93,7 @@
             <path d="M12.5 3h-9A1.5 1.5 0 0 0 2 4.5v7A1.5 1.5 0 0 0 3.5 13h9a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 12.5 3z"/>
             <polyline points="2,4.5 8,9 14,4.5"/>
           </svg>
-          <a href="mailto:hello@azmeerbakery.pk" class="footer-contact-row__link">hello@azmeerbakery.pk</a>
+          <a href="mailto:hello@Amsazbakery.pk" class="footer-contact-row__link">hello@Amsazbakery.pk</a>
         </div>
 
         <div class="footer-contact-row">
@@ -112,6 +112,6 @@
   <div class="footer-divider" aria-hidden="true"></div>
 
   <p class="footer-copy">
-    &copy; {{ date('Y') }} Azmeer Bakery. All rights reserved.
+    &copy; {{ date('Y') }} Amsaz Sweets. All rights reserved.
   </p>
 </footer>

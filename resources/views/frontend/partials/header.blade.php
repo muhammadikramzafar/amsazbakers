@@ -6,7 +6,7 @@
 
     {{-- Logo --}}
     <a href="{{ route('home') }}" class="site-header__logo" aria-label="{{ config('app.name') }} Home">
-      AZMEER BAKERY
+      Amsaz Sweets
     </a>
 
     {{-- Desktop nav links --}}

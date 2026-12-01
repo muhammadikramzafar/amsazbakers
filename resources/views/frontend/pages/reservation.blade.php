@@ -1,5 +1,5 @@
 @extends('frontend.layouts.app')
-@section('title', 'Make a Reservation — Azmeer Bakery')
+@section('title', 'Make a Reservation — Amsaz Sweets')
 @section('content')
 
   <section class="page-banner">

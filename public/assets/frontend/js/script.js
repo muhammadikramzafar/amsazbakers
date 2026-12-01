@@ -1,5 +1,5 @@
-/**
- * AZMEER BAKERY — script.js
+﻿/**
+ * Amsaz Sweets — script.js
  * Global JavaScript for all pages
  * Vanilla JS only — no frameworks
  */

@@ -1,5 +1,5 @@
 @extends('frontend.layouts.app')
-@section('title', '#'.$blogTag->name.' — Azmeer Bakery Blog')
+@section('title', '#'.$blogTag->name.' — Amsaz Sweets Blog')
 
 @push('styles')
 <style>

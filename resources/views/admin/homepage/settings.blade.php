@@ -223,7 +223,7 @@
           <label class="form-label">Instagram Handle</label>
           <input class="form-control" type="text" name="instagram_handle"
                  value="{{ old('instagram_handle', $settings->instagram_handle) }}"
-                 placeholder="@azmeerbakery">
+                 placeholder="@Amsazbakery">
         </div>
       </div>
     </div>
@@ -239,13 +239,13 @@
         <label class="form-label">SEO Title <span style="font-weight:400;color:var(--clr-muted);">(max 60 chars)</span></label>
         <input class="form-control" type="text" name="seo_title" maxlength="255"
                value="{{ old('seo_title', $settings->seo_title) }}"
-               placeholder="Azmeer Bakery — Fresh Baked Goods in Lahore">
+               placeholder="Amsaz Sweets — Fresh Baked Goods in Lahore">
       </div>
 
       <div class="form-group">
         <label class="form-label">Meta Description <span style="font-weight:400;color:var(--clr-muted);">(max 160 chars)</span></label>
         <textarea class="form-control" name="seo_description" rows="3" maxlength="500"
-                  placeholder="Order freshly baked breads, pastries, cakes and traditional sweets from Azmeer Bakery…">{{ old('seo_description', $settings->seo_description) }}</textarea>
+                  placeholder="Order freshly baked breads, pastries, cakes and traditional sweets from Amsaz Sweets…">{{ old('seo_description', $settings->seo_description) }}</textarea>
       </div>
 
       <div class="form-group">

@@ -41,16 +41,16 @@ class HomepageSeeder extends Seeder
             'fresh_count'              => 3,
             'why_choose_active'        => true,
             'why_choose_heading'       => 'Why Choose Us',
-            'why_choose_subheading'    => 'The Azmeer difference — quality you can taste',
+            'why_choose_subheading'    => 'The Amsaz difference — quality you can taste',
             'cta_active'               => true,
             'testimonials_active'      => true,
             'testimonials_heading'     => 'A Slice of Happiness',
             'instagram_active'         => false,
             'instagram_heading'        => 'Follow Our Journey',
-            'instagram_handle'         => '@azmeerbakery',
-            'seo_title'                => 'Azmeer Bakery — Crafted with Love, Delivered Fresh',
-            'seo_description'          => 'Discover handcrafted bakery delights, fresh-baked breads, traditional sweets and custom cakes from Azmeer Bakery in Lahore, Pakistan.',
-            'seo_keywords'             => 'bakery Lahore, fresh bread, cakes, sweets, Pakistan bakery, custom cake, Azmeer',
+            'instagram_handle'         => '@Amsazbakery',
+            'seo_title'                => 'Amsaz Sweets — Crafted with Love, Delivered Fresh',
+            'seo_description'          => 'Discover handcrafted bakery delights, fresh-baked breads, traditional sweets and custom cakes from Amsaz Sweets in Lahore, Pakistan.',
+            'seo_keywords'             => 'bakery Lahore, fresh bread, cakes, sweets, Pakistan bakery, custom cake, Amsaz',
         ]);
 
         // Hero slides
@@ -71,7 +71,7 @@ class HomepageSeeder extends Seeder
         AboutSection::updateOrCreate(['id' => 1], [
             'heading'      => 'Our Story',
             'subheading'   => 'Baking happiness since 1998',
-            'description'  => '<p>Azmeer Bakery was born from a simple belief: that every bite should tell a story of love, tradition, and craftsmanship. Founded in Lahore, we blend the finest ingredients with time-honored recipes to create bakery experiences that are truly unforgettable.</p><p>From humble beginnings to becoming one of Lahore\'s most trusted bakeries, our commitment to quality has never wavered. Every product that leaves our kitchen is made fresh, with care, and with the warmth of a family tradition.</p>',
+            'description'  => '<p>Amsaz Sweets was born from a simple belief: that every bite should tell a story of love, tradition, and craftsmanship. Founded in Lahore, we blend the finest ingredients with time-honored recipes to create bakery experiences that are truly unforgettable.</p><p>From humble beginnings to becoming one of Lahore\'s most trusted bakeries, our commitment to quality has never wavered. Every product that leaves our kitchen is made fresh, with care, and with the warmth of a family tradition.</p>',
             'btn_text'     => 'Read Our Full Story',
             'btn_url'      => '/page/our-story',
             'stat1_number' => '25+',

@@ -6,7 +6,7 @@
   {{-- Brand --}}
   <div class="admin-sidebar__brand">
     <a href="{{ route('admin.dashboard') }}" class="admin-sidebar__logo">
-      AZMEER BAKERY
+      Amsaz Sweets
     </a>
     <span class="admin-sidebar__subtitle">Admin Panel</span>
   </div>

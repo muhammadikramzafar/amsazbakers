@@ -1,6 +1,6 @@
 @extends('frontend.layouts.app')
 
-@section('title', 'Checkout — Azmeer Bakery')
+@section('title', 'Checkout — Amsaz Sweets')
 
 @section('content')
 
