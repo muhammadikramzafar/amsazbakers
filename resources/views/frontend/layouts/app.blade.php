@@ -17,6 +17,7 @@
   {{-- Styles --}}
   <link rel="stylesheet" href="{{ asset('assets/frontend/css/style.css') }}" />
   @stack('styles')
+  @include('partials.analytics')
 </head>
 <body>
 

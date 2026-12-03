@@ -9,6 +9,7 @@
 
     {{-- Place your existing CSS links here --}}
     @stack('styles')
+    @include('partials.analytics')
 </head>
 <body>
 
